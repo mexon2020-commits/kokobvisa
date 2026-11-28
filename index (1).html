@@ -1,0 +1,559 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KOKOB | Visa &amp; Travel Services</title>
+<meta name="description" content="KOKOB Visa &amp; Travel Services: Ihr persönlicher Visa-Service. UK, Kanada, USA, Schengen und viele weitere Länder.">
+<meta name="theme-color" content="#143560">
+<link rel="icon" type="image/png" href="data:image/png;base64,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">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="canonical" href="https://kokobvisa.com/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://kokobvisa.com/">
+<meta property="og:title" content="KOKOB | Visa &amp; Travel Services">
+<meta property="og:description" content="Ihr Visum. Einfach erledigt. Persönlicher Visa-Service für Reisende weltweit. Anfrage direkt per WhatsApp.">
+<meta property="og:image" content="https://kokobvisa.com/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://kokobvisa.com/og.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --navy:#143560; --navy-2:#0c2244; --gold:#c9a24b; --gold-2:#e2c27a;
+    --ink:#1b2333; --muted:#5d6779; --bg:#f7f5f0; --card:#ffffff; --line:#e6e1d6;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:Inter,system-ui,sans-serif;color:var(--ink);background:var(--bg);line-height:1.6}
+  a{color:inherit;text-decoration:none}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+  h1,h2,h3{font-family:Montserrat,sans-serif;line-height:1.2}
+
+  /* Lang toggle */
+  .de,.en{display:none}[data-lang="de"] .de,[data-lang="en"] .en{display:inline}
+
+  /* Nav */
+  nav{position:sticky;top:0;z-index:20;background:rgba(20,53,96,.97);backdrop-filter:blur(8px);color:#fff}
+  nav .wrap{display:flex;align-items:center;justify-content:space-between;height:68px}
+  .logo{display:flex;align-items:center;gap:10px;font-family:Montserrat,sans-serif;font-size:22px;font-weight:700;letter-spacing:.5px}
+  .logo .lt{display:flex;flex-direction:column;line-height:1.05}.logo b{font-weight:800;letter-spacing:2px;font-size:21px}.logo small{font:500 9.5px Montserrat,sans-serif;letter-spacing:1.6px;text-transform:uppercase;opacity:.85}
+  .links{display:flex;gap:28px;align-items:center;font-size:14px}
+  .links a:not(.btn){opacity:.85} .links a:not(.btn):hover{opacity:1;color:var(--gold-2)}
+  .lang{display:flex;border:1px solid rgba(255,255,255,.3);border-radius:999px;overflow:hidden}
+  .lang button{background:none;border:0;color:#fff;padding:6px 12px;font:600 12px Inter,sans-serif;cursor:pointer}
+  .lang button.on{background:var(--gold);color:var(--navy)}
+  .btn{display:inline-flex;align-items:center;gap:8px;background:var(--gold);color:var(--navy);font-weight:600;padding:12px 22px;border-radius:999px;transition:.2s;font-size:15px}
+  .btn:hover{background:var(--gold-2)}
+  .btn.ghost{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.4)}
+  .btn.ghost:hover{border-color:var(--gold);color:var(--gold-2)}
+
+  /* Hero */
+  .hero{background:radial-gradient(1200px 500px at 80% -10%,#22508f 0%,transparent 60%),var(--navy);color:#fff;padding:96px 0 110px}
+  .hero-grid{display:grid;grid-template-columns:1.1fr 1fr;gap:56px;align-items:center}
+  .hero{position:relative;overflow:hidden}
+  .hero::after{content:"";position:absolute;right:-120px;bottom:-160px;width:620px;height:620px;background:url(data:image/png;base64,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) center/contain no-repeat;opacity:.05;pointer-events:none}
+  .hero .wrap{position:relative;z-index:1}
+  .trust{list-style:none;margin-top:30px;display:grid;gap:12px}
+  .trust li{display:flex;align-items:center;gap:12px;font-size:16px;opacity:.92}
+  .trust li::before{content:"";width:22px;height:22px;flex:0 0 22px;border-radius:50%;background:var(--gold) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23143560' stroke-width='3'%3E%3Cpath d='M6 12l4 4 8-8'/%3E%3C/svg%3E") center/14px no-repeat}
+  .hero-grid>*{min-width:0}.rq label{min-width:0}.rq select,.rq input{width:100%;min-width:0;max-width:100%}
+  .hero-card{background:#fff;color:var(--ink);border-radius:22px;padding:30px;box-shadow:0 30px 60px rgba(0,0,0,.28)}
+  .hero-card h3{font-size:22px;color:var(--navy);margin-bottom:4px}
+  .hero-card .sub{color:var(--muted);font-size:14px;margin-bottom:18px}
+  .hero-card .rq{background:none;border:0;padding:0;max-width:none;gap:14px}
+  .hero .eyebrow{color:var(--gold);font-weight:600;letter-spacing:2px;text-transform:uppercase;font-size:13px}
+  .hero h1{font-size:clamp(36px,5.5vw,62px);margin:16px 0 20px;max-width:780px}
+  .hero h1 em{color:var(--gold);font-style:normal}
+  .hero p.lead{font-size:18px;opacity:.85;max-width:620px}
+  .hero .cta{display:flex;gap:14px;margin-top:34px;flex-wrap:wrap}
+  .stats{display:flex;gap:44px;margin-top:60px;flex-wrap:wrap}
+  .stats b{display:block;font-family:Montserrat,sans-serif;font-size:30px;color:var(--gold)}
+  .stats small{opacity:.75;font-size:14px}
+
+  section{padding:90px 0}
+  .head{text-align:center;max-width:680px;margin:0 auto 52px}
+  .head .eyebrow{color:var(--gold);font-weight:600;letter-spacing:2px;text-transform:uppercase;font-size:13px}
+  .head h2{font-size:clamp(28px,3.6vw,40px);margin:10px 0 12px;color:var(--navy)}
+  .head p{color:var(--muted)}
+
+  /* Features */
+  .grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:30px}
+  .card .ic{width:46px;height:46px;border-radius:12px;background:var(--navy);display:grid;place-items:center;margin-bottom:18px}
+  .card h3{font-size:20px;color:var(--navy);margin-bottom:8px}
+  .card p{color:var(--muted);font-size:15px}
+
+  /* Countries */
+  .countries{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .chips{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
+  .chip{display:flex;align-items:center;gap:10px;padding:12px 20px;border:1px solid var(--line);border-radius:999px;background:var(--bg);font-weight:500}
+  .chip .f{font-size:20px}
+  .chip.top{background:var(--navy);color:#fff;border-color:var(--navy)}
+  .note{text-align:center;color:var(--muted);margin-top:28px;font-size:15px}
+
+  /* Steps */
+  .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;counter-reset:s}
+  .step{position:relative;padding:30px 24px;background:var(--card);border-radius:18px;border:1px solid var(--line)}
+  .step::before{counter-increment:s;content:counter(s);display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:var(--gold);color:var(--navy);font-weight:700;margin-bottom:16px}
+  .step h3{font-size:18px;color:var(--navy);margin-bottom:6px}
+  .step p{color:var(--muted);font-size:14.5px}
+
+  /* Price */
+  .price{background:var(--navy);color:#fff;border-radius:26px;padding:56px;display:grid;grid-template-columns:1.2fr 1fr;gap:40px;align-items:center}
+  .price h2{font-size:clamp(28px,3.4vw,38px);margin-bottom:14px}
+  .price h2 em{color:var(--gold);font-style:normal}
+  .price p{opacity:.85}
+  .price ul{list-style:none;display:grid;gap:12px}
+  .price li{display:flex;gap:12px;align-items:flex-start}
+  .price li::before{content:"";flex:0 0 8px;height:8px;margin-top:9px;border-radius:50%;background:var(--gold)}
+  .pay{display:flex;gap:10px;margin-top:22px;flex-wrap:wrap}
+  .pay span{border:1px solid rgba(255,255,255,.3);padding:6px 14px;border-radius:8px;font-size:13px;font-weight:600}
+
+  /* FAQ */
+  .faq{max-width:780px;margin:0 auto}
+  details{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px 24px;margin-bottom:12px}
+  summary{cursor:pointer;font-weight:600;color:var(--navy);list-style:none;display:flex;justify-content:space-between;gap:16px}
+  summary::after{content:"+";color:var(--gold);font-size:22px;line-height:1}
+  details[open] summary::after{content:"–"}
+  details p{color:var(--muted);margin-top:12px;font-size:15px}
+
+  /* Contact */
+  .contact{background:radial-gradient(900px 400px at 20% 0%,#22508f 0%,transparent 60%),var(--navy);color:#fff;text-align:center}
+  .contact h2{font-size:clamp(30px,4vw,44px);margin-bottom:14px}
+  .contact p{opacity:.85;max-width:560px;margin:0 auto 30px}
+  .contact .cta{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+  .contact .info{margin-top:30px;opacity:.75;font-size:14px}
+
+  .rq{max-width:720px;margin:0 auto;background:var(--card);border:1px solid var(--line);border-radius:22px;padding:34px;display:grid;grid-template-columns:1fr 1fr;gap:18px}
+  .rq label{display:flex;flex-direction:column;gap:7px;font-weight:600;font-size:14px;color:var(--navy)}
+  .rq .full{grid-column:1/-1}
+  .rq input,.rq select{font:400 15px Inter,sans-serif;padding:13px 14px;border:1px solid var(--line);border-radius:12px;background:var(--bg);color:var(--ink)}
+  .rq input:focus,.rq select:focus{outline:2px solid var(--gold);border-color:transparent}
+  .rq .btn{justify-content:center;border:0;cursor:pointer;padding:15px}
+  .rq .err,.rq .fallback{grid-column:1/-1;display:none;font-size:14px}
+  .rq .err{color:#b3261e} .rq .fallback a{color:var(--navy);text-decoration:underline}
+  .rq .err.show,.rq .fallback.show{display:block}
+  @media (max-width:600px){.rq{grid-template-columns:1fr;padding:24px}}
+  .social{display:flex;gap:14px;justify-content:center;margin-top:26px}
+  .social a{width:46px;height:46px;border-radius:50%;border:1px solid rgba(255,255,255,.35);display:grid;place-items:center;color:#fff;transition:.2s}
+  .social a:hover{border-color:var(--gold);color:var(--gold-2)}
+  .social.sm{display:inline-flex;margin:0 0 0 12px;gap:8px;vertical-align:middle}
+  .social.sm a{width:32px;height:32px;border-color:rgba(255,255,255,.2)}
+  .social.sm svg{width:16px;height:16px}
+  .visas{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .vgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:20px;align-items:start}
+  .vc{border:1px solid var(--line);border-radius:18px;padding:24px;background:var(--bg);display:flex;flex-direction:column;gap:14px}
+  .vc .top{display:flex;align-items:center;gap:12px}
+  .vc .flag{font-size:32px;line-height:1}
+  .vc h3{font-size:19px;color:var(--navy)}
+  .vc .subt{font-size:13px;color:var(--muted)}
+  .vc .rows{display:grid;gap:8px}
+  .vc .row{display:flex;justify-content:space-between;align-items:center;background:#fff;border:1px solid var(--line);border-radius:12px;padding:10px 14px}
+  .vc .row .t{font-size:14px;color:var(--muted)}
+  .vc .row .t b{color:var(--ink);font-weight:600}
+  .vc .row .pr small{font-size:12px;font-weight:600;color:var(--muted)}.vc .row .pr.ask{font-size:14px}
+  .vc .row .pr{font-weight:700;color:var(--navy);font-size:18px;white-space:nowrap}
+  .vc .row .t b.opt{color:var(--navy);font-size:14px}.vc .row .t{line-height:1.5}
+  .vc .row{display:block!important;background:#fff;border:1px solid var(--line);border-radius:12px;padding:10px 14px}
+  .vc .row .rt{display:flex;justify-content:space-between;align-items:baseline;gap:10px}
+  .vc .row .lab{font-size:14px;font-weight:600;color:var(--navy)}
+  .vc .row .t{font-size:13.5px;color:var(--muted);margin-top:4px}.vc .row .t b{color:var(--ink);font-weight:600}
+  .vc .valid{font-size:13.5px;color:var(--ink);background:#fff;border:1px solid var(--line);border-radius:12px;padding:10px 14px;line-height:1.45}.vc .valid b{color:var(--navy);font-weight:600}
+  .vc details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin:0}
+  .vc summary{font-size:14px}
+  .vc ul{margin:10px 0 0 18px;color:var(--ink);font-size:14px;display:grid;gap:6px}
+  .vc .vn{font-size:13px;color:var(--muted);margin-top:10px}
+  .vc .btn{justify-content:center;border:0;cursor:pointer;padding:12px}
+  footer{background:#0c2244;color:rgba(255,255,255,.6);font-size:13px;padding:30px 0}
+  footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+
+  .wa-float{position:fixed;left:20px;bottom:20px;z-index:30;width:58px;height:58px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 8px 24px rgba(0,0,0,.25)}
+
+  @media (max-width:900px){
+    .grid3,.steps{grid-template-columns:1fr 1fr}
+    .price{grid-template-columns:1fr;padding:36px}
+    .links a:not(.btn){display:none}
+    .hero-grid{grid-template-columns:1fr;gap:36px}.hero::after{width:380px;height:380px;right:-120px;top:20px}
+  }
+  @media (max-width:600px){
+    .grid3,.steps{grid-template-columns:1fr}
+    .hero{padding:50px 0 60px}.hero-card{padding:22px}
+    section{padding:64px 0}
+    .links .btn{display:none}
+  }
+</style>
+</head>
+<body data-lang="de">
+
+<nav>
+  <div class="wrap">
+    <a href="#top" class="logo"><img src="data:image/png;base64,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" alt="" height="38"><span class="lt"><b>KOKOB</b><small>Visa &amp; Travel Services</small></span></a>
+    <div class="links">
+      <a href="#leistungen"><span class="de">Leistungen</span><span class="en">Services</span></a>
+      <a href="#preise"><span class="de">Preise</span><span class="en">Prices</span></a>
+      <a href="#ablauf"><span class="de">Ablauf</span><span class="en">Process</span></a>
+      <a href="#faq">FAQ</a>
+      <div class="lang"><button data-set="de" class="on">DE</button><button data-set="en">EN</button></div>
+      <a class="btn" href="#anfrage"><span class="de">Anfrage senden</span><span class="en">Send request</span></a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="wrap hero-grid"><div>
+    <div class="eyebrow">Visa Concierge</div>
+    <h1>
+      <span class="de">Ihr Visum. <em>Einfach erledigt.</em></span>
+      <span class="en">Your visa. <em>Simply done.</em></span>
+    </h1>
+    <p class="lead">
+      <span class="de">Persönlicher Visa-Service für Reisende weltweit. Wir prüfen Ihre Unterlagen, erstellen den kompletten Antrag und begleiten Sie bis zum Entscheid.</span>
+      <span class="en">Personal visa service for travellers worldwide. We review your documents, prepare the complete application and support you until the decision.</span>
+    </p>
+    <ul class="trust">
+      <li><span class="de">Fixpreis inkl. Behördengebühren</span><span class="en">Fixed fee incl. government fees</span></li>
+      <li><span class="de">Alles bequem per WhatsApp</span><span class="en">Everything via WhatsApp</span></li>
+      <li><span class="de">Auch für komplexe Fälle</span><span class="en">Complex cases welcome</span></li>
+    </ul>
+  </div>
+  <div class="hero-card" id="anfrage">
+    <h3><span class="de">Visum anfragen</span><span class="en">Request your visa</span></h3>
+    <p class="sub"><span class="de">In 30 Sekunden ausfüllen, WhatsApp öffnet sich mit Ihrer Nachricht.</span><span class="en">Fill in within 30 seconds, WhatsApp opens with your message.</span></p>
+    <form class="rq" id="rq" novalidate>
+      <label><span class="de">Reiseziel</span><span class="en">Destination</span>
+        <select name="dest" required></select></label>
+      <label><span class="de">Nationalität</span><span class="en">Nationality</span>
+        <select name="pass" required></select></label>
+      <label><span class="de">Wohnland</span><span class="en">Country of residence</span>
+        <select name="home" required></select></label>
+      <label><span class="de">Reisedatum</span><span class="en">Travel date</span>
+        <input name="date" data-ph-de="z.B. März 2027" data-ph-en="e.g. March 2027" data-ph-ti="ንኣብነት መጋቢት 2027" data-ph-am="ለምሳሌ መጋቢት 2027" placeholder="z.B. März 2027"></label>
+      <label class="full"><span class="de">Ihr Name</span><span class="en">Your name</span>
+        <input name="name" required></label>
+      <p class="err" id="rq-err"><span class="de">Bitte Reiseziel, Nationalität, Wohnland und Name ausfüllen.</span><span class="en">Please fill in destination, nationality, country of residence and name.</span></p>
+      <button class="btn full" type="submit">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 00-8.6 15.1L2 22l5-1.3A10 10 0 1012 2z"/></svg>
+        <span class="de">Per WhatsApp senden</span><span class="en">Send via WhatsApp</span></button>
+      <p class="fallback" id="rq-fb"><a target="_blank" rel="noopener" id="rq-link"><span class="de">WhatsApp hat sich nicht geöffnet? Hier tippen.</span><span class="en">WhatsApp did not open? Tap here.</span></a></p>
+    </form>
+  </div>
+  </div>
+</header>
+
+<section id="leistungen">
+  <div class="wrap">
+    <div class="head">
+      <div class="eyebrow"><span class="de">Leistungen</span><span class="en">Services</span></div>
+      <h2><span class="de">Wir übernehmen den Papierkram</span><span class="en">We handle the paperwork</span></h2>
+      <p><span class="de">Sie schicken uns Ihre Dokumente, wir kümmern uns um den Rest.</span><span class="en">You send us your documents, we take care of the rest.</span></p>
+    </div>
+    <div class="grid3">
+      <div class="card">
+        <div class="ic"><svg width="22" height="22" fill="none" stroke="#c9a24b" stroke-width="2" viewBox="0 0 24 24"><path d="M9 12l2 2 4-4"/><path d="M12 3l8 4v5c0 5-3.5 8-8 9-4.5-1-8-4-8-9V7z"/></svg></div>
+        <h3><span class="de">Dokumenten-Check</span><span class="en">Document check</span></h3>
+        <p><span class="de">Wir prüfen alle Unterlagen auf Vollständigkeit und sagen Ihnen genau, was noch fehlt.</span><span class="en">We check all documents for completeness and tell you exactly what is missing.</span></p>
+      </div>
+      <div class="card">
+        <div class="ic"><svg width="22" height="22" fill="none" stroke="#c9a24b" stroke-width="2" viewBox="0 0 24 24"><path d="M14 3H6a2 2 0 00-2 2v14a2 2 0 002 2h12a2 2 0 002-2V9z"/><path d="M14 3v6h6M8 13h8M8 17h5"/></svg></div>
+        <h3><span class="de">Antrag und Begleitschreiben</span><span class="en">Application and cover letter</span></h3>
+        <p><span class="de">Wir füllen den Antrag aus und schreiben ein individuelles Begleitschreiben, das Ihre Situation klar darstellt.</span><span class="en">We complete the application and write a tailored cover letter that presents your situation clearly.</span></p>
+      </div>
+      <div class="card">
+        <div class="ic"><svg width="22" height="22" fill="none" stroke="#c9a24b" stroke-width="2" viewBox="0 0 24 24"><path d="M3 12h4l3 8 4-16 3 8h4"/></svg></div>
+        <h3><span class="de">Begleitung bis zum Entscheid</span><span class="en">Support until the decision</span></h3>
+        <p><span class="de">Termine, Fragen, Nachforderungen: Wir bleiben an Ihrem Dossier dran, bis das Visum da ist.</span><span class="en">Appointments, questions, follow-ups: we stay on your file until the visa is issued.</span></p>
+      </div>
+      <div class="card">
+        <div class="ic"><svg width="22" height="22" fill="none" stroke="#c9a24b" stroke-width="2" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-4 4.5-6 8-6s7 2 8 6"/></svg></div>
+        <h3><span class="de">Auch komplexe Fälle</span><span class="en">Complex cases too</span></h3>
+        <p><span class="de">Besondere Aufenthaltssituation oder schwierige Ausgangslage? Genau darauf sind wir spezialisiert.</span><span class="en">Special residence situation or a tricky starting point? That is exactly what we specialise in.</span></p>
+      </div>
+      <div class="card">
+        <div class="ic"><svg width="22" height="22" fill="none" stroke="#c9a24b" stroke-width="2" viewBox="0 0 24 24"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/></svg></div>
+        <h3><span class="de">Alles über WhatsApp</span><span class="en">Everything via WhatsApp</span></h3>
+        <p><span class="de">Kein Termin vor Ort nötig. Dokumente schicken, Fragen stellen, Status abfragen: direkt im Chat.</span><span class="en">No office visit needed. Send documents, ask questions, check status: right in the chat.</span></p>
+      </div>
+      <div class="card">
+        <div class="ic"><svg width="22" height="22" fill="none" stroke="#c9a24b" stroke-width="2" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 10h18"/></svg></div>
+        <h3><span class="de">Ein Preis, keine Überraschungen</span><span class="en">One price, no surprises</span></h3>
+        <p><span class="de">Fixpreis inklusive Behördengebühren. Sie wissen von Anfang an, was es kostet.</span><span class="en">Fixed fee including government fees. You know the cost from the start.</span></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="preise" class="visas">
+  <div class="wrap">
+    <div class="head">
+      <div class="eyebrow"><span class="de">Visa &amp; Preise</span><span class="en">Visas &amp; prices</span></div>
+      <h2><span class="de">Unsere Visa-Angebote</span><span class="en">Our visa services</span></h2>
+      <p><span class="de">Fixpreis pro Antrag, Behördengebühren inklusive.</span><span class="en">Fixed fee per application, government fees included.</span></p>
+    </div>
+    <div class="vgrid" id="vgrid"></div>
+    <p class="note"><span class="de">Die genaue Liste für Ihre Situation erhalten Sie nach Ihrer Anfrage. Weitere Länder auf Anfrage.</span><span class="en">You receive the exact list for your situation after your request. More countries on request.</span></p>
+  </div>
+</section>
+
+<section id="ablauf">
+  <div class="wrap">
+    <div class="head">
+      <div class="eyebrow"><span class="de">Ablauf</span><span class="en">Process</span></div>
+      <h2><span class="de">In 4 Schritten zum Visum</span><span class="en">Your visa in 4 steps</span></h2>
+    </div>
+    <div class="steps">
+      <div class="step">
+        <h3><span class="de">Anfrage</span><span class="en">Request</span></h3>
+        <p><span class="de">Schreiben Sie uns auf WhatsApp, wohin und wann Sie reisen möchten.</span><span class="en">Message us on WhatsApp with your destination and travel dates.</span></p>
+      </div>
+      <div class="step">
+        <h3><span class="de">Dokumente</span><span class="en">Documents</span></h3>
+        <p><span class="de">Sie erhalten eine klare Liste und schicken uns die Unterlagen direkt im Chat.</span><span class="en">You get a clear checklist and send us your documents right in the chat.</span></p>
+      </div>
+      <div class="step">
+        <h3><span class="de">Bezahlung</span><span class="en">Payment</span></h3>
+        <p><span class="de">Fixpreis bezahlen per TWINT, Debit- oder Kreditkarte.</span><span class="en">Pay the fixed fee by TWINT, debit or credit card.</span></p>
+      </div>
+      <div class="step">
+        <h3><span class="de">Antrag und Visum</span><span class="en">Application and visa</span></h3>
+        <p><span class="de">Wir reichen den kompletten Antrag ein und begleiten Sie bis zum Entscheid.</span><span class="en">We submit the complete application and support you until the decision.</span></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="price">
+      <div>
+        <h2><span class="de">Ein Preis. <em>Alles inklusive.</em></span><span class="en">One price. <em>All inclusive.</em></span></h2>
+        <p><span class="de">Keine versteckten Kosten, keine Zusatzgebühren. Den genauen Preis für Ihr Zielland erhalten Sie direkt auf WhatsApp.</span><span class="en">No hidden costs, no extra fees. Get the exact price for your destination directly on WhatsApp.</span></p>
+        <div class="pay"><span>TWINT</span><span>Debit</span><span>Visa</span><span>Mastercard</span></div>
+      </div>
+      <ul>
+        <li><span class="de">Prüfung aller Dokumente</span><span class="en">Review of all documents</span></li>
+        <li><span class="de">Ausfüllen des Antrags</span><span class="en">Completion of the application</span></li>
+        <li><span class="de">Individuelles Begleitschreiben</span><span class="en">Tailored cover letter</span></li>
+        <li><span class="de">Behördengebühren inbegriffen</span><span class="en">Government fees included</span></li>
+        <li><span class="de">Begleitung bis zum Entscheid</span><span class="en">Support until the decision</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="faq" style="padding-top:0">
+  <div class="wrap">
+    <div class="head">
+      <div class="eyebrow">FAQ</div>
+      <h2><span class="de">Häufige Fragen</span><span class="en">Frequently asked questions</span></h2>
+    </div>
+    <div class="faq">
+      <details>
+        <summary><span class="de">Wer kann den Service nutzen?</span><span class="en">Who can use the service?</span></summary>
+        <p><span class="de">Alle, die ein Touristenvisum benötigen, egal wo sie wohnen.</span><span class="en">Anyone who needs a tourist visa, wherever they live.</span></p>
+      </details>
+      <details>
+        <summary><span class="de">Welche Dokumente brauche ich?</span><span class="en">Which documents do I need?</span></summary>
+        <p><span class="de">Das hängt vom Zielland ab. Nach Ihrer Anfrage erhalten Sie eine genaue Liste, z.B. klares Passfoto, Porträtfoto (Gesicht gut sichtbar), Aufenthaltsbewilligung und Finanznachweise.</span><span class="en">It depends on the destination. After your request you receive an exact list, e.g. clear passport photo, portrait photo (face clearly visible), residence permit and proof of funds.</span></p>
+      </details>
+      <details>
+        <summary><span class="de">Muss ich Flug und Hotel schon gebucht haben?</span><span class="en">Do I need to book flights and hotel first?</span></summary>
+        <p><span class="de">Nein. Wir empfehlen, erst nach dem Visumsentscheid zu buchen, um unnötige Kosten zu vermeiden.</span><span class="en">No. We recommend booking only after the visa decision to avoid unnecessary costs.</span></p>
+      </details>
+      <details>
+        <summary><span class="de">Wie lange dauert es?</span><span class="en">How long does it take?</span></summary>
+        <p><span class="de">Die Bearbeitungszeit hängt von der jeweiligen Behörde ab. Wir nennen Ihnen bei der Anfrage eine realistische Einschätzung.</span><span class="en">Processing time depends on the respective authority. We give you a realistic estimate when you enquire.</span></p>
+      </details>
+      <details>
+        <summary><span class="de">Wie kann ich bezahlen?</span><span class="en">How can I pay?</span></summary>
+        <p><span class="de">Per TWINT, Debit- oder Kreditkarte. Nach erfolgter Zahlung ist keine Rückerstattung möglich.</span><span class="en">By TWINT, debit or credit card. No refunds are possible after payment.</span></p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="kontakt">
+  <div class="wrap">
+    <h2><span class="de">Bereit für Ihre nächste Reise?</span><span class="en">Ready for your next trip?</span></h2>
+    <p><span class="de">Schreiben Sie uns, wir melden uns schnell mit allen Infos zu Ihrem Visum.</span><span class="en">Message us and we will get back to you quickly with everything about your visa.</span></p>
+    <div class="cta">
+      <a class="btn" href="https://wa.me/41767407779" data-wa target="_blank" rel="noopener">WhatsApp +41 76 740 77 79</a>
+      <a class="btn ghost" href="mailto:info@kokobvisa.com">info@kokobvisa.com</a>
+    </div>
+    <div class="social"><a href="https://www.instagram.com/kokobvisa" target="_blank" rel="noopener" aria-label="Instagram"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a><a href="https://www.tiktok.com/@kokobvisa" target="_blank" rel="noopener" aria-label="TikTok"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M16.6 2h-3.3v13.4a2.9 2.9 0 11-2.9-2.9c.3 0 .6 0 .9.1V9.2a6.3 6.3 0 105.3 6.2V8.6a7.9 7.9 0 004.4 1.4V6.7a4.6 4.6 0 01-4.4-4.7z"/></svg></a></div>
+    <div class="info">
+      <span class="de">Antwort in der Regel innerhalb weniger Stunden</span><span class="en">We usually reply within a few hours</span>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div>© 2026 KOKOB Visa &amp; Travel Services · <span class="de">ein Angebot der</span><span class="en">a service of</span> Noxem GmbH · Baselstrasse 59 · 6003 Luzern</div>
+    <div class="fsoc">info@kokobvisa.com · +41 76 740 77 79 <div class="social sm"><a href="https://www.instagram.com/kokobvisa" target="_blank" rel="noopener" aria-label="Instagram"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a><a href="https://www.tiktok.com/@kokobvisa" target="_blank" rel="noopener" aria-label="TikTok"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M16.6 2h-3.3v13.4a2.9 2.9 0 11-2.9-2.9c.3 0 .6 0 .9.1V9.2a6.3 6.3 0 105.3 6.2V8.6a7.9 7.9 0 004.4 1.4V6.7a4.6 4.6 0 01-4.4-4.7z"/></svg></a></div></div>
+  </div>
+</footer>
+
+<a class="wa-float" href="https://wa.me/41767407779" data-wa target="_blank" rel="noopener" aria-label="WhatsApp">
+  <svg width="30" height="30" viewBox="0 0 24 24" fill="#fff"><path d="M12 2a10 10 0 00-8.6 15.1L2 22l5-1.3A10 10 0 1012 2zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2s-1 .3-3.4-.7c-2.9-1.1-4.7-4.1-4.8-4.3-.1-.2-1.2-1.5-1.2-2.9s.7-2.1 1-2.4c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.6.3.1.2.1.7-.1 1.3z"/></svg>
+</a>
+
+<script>
+  (function(){
+    var body=document.body, btns=document.querySelectorAll('.lang button');
+    function set(l){
+      body.setAttribute('data-lang',l); document.documentElement.lang=l;
+      btns.forEach(function(b){b.classList.toggle('on',b.dataset.set===l)});
+      try{localStorage.setItem('kv-lang',l)}catch(e){}
+    }
+    btns.forEach(function(b){b.addEventListener('click',function(){set(b.dataset.set)})});
+    var saved=null; try{saved=localStorage.getItem('kv-lang')}catch(e){}
+    if(saved==='de'||saved==='en'){set(saved)}else{
+      var ls=(navigator.languages&&navigator.languages.length?navigator.languages:[navigator.language||'en']);
+      var f0=String(ls[0]).toLowerCase().slice(0,2); set(f0==='de'?'de':'en');
+    }
+  })();
+
+  (function(){
+    var NUM='41767407779';
+    var f=document.getElementById('rq');
+    var C=[["AW","Aruba","Aruba","ኣሩባ","አሩባ"],["AF","Afghanistan","Afghanistan","ኣፍጋኒስታን","አፍጋኒስታን"],["AO","Angola","Angola","ኣንጎላ","አንጐላ"],["AI","Anguilla","Anguilla","ኣንጒላ","አንጉይላ"],["AX","Ålandinseln","Åland Islands","ደሴታት ኣላንድ","የአላንድ ደሴቶች"],["AL","Albanien","Albania","ኣልባንያ","አልባኒያ"],["AD","Andorra","Andorra","ኣንዶራ","አንዶራ"],["AE","Vereinigte Arabische Emirate (VAE)","United Arab Emirates (UAE)","ሕቡራት ኢማራት ዓረብ","የተባበሩት ዓረብ ኤምሬትስ"],["AR","Argentinien","Argentina","ኣርጀንቲና","አርጀንቲና"],["AM","Armenien","Armenia","ኣርሜንያ","አርሜኒያ"],["AS","Amerikanisch-Samoa","American Samoa","ኣመሪካዊት ሳሞኣ","የአሜሪካ ሳሞአ"],["AG","Antigua und Barbuda","Antigua & Barbuda","ኣንቲጓን ባርቡዳን","አንቲጓ እና ባርቡዳ"],["AU","Australien","Australia","ኣውስትራልያ","አውስትራልያ"],["AT","Österreich","Austria","ኦስትርያ","ኦስትሪያ"],["AZ","Aserbaidschan","Azerbaijan","ኣዘርባጃን","አዘርባጃን"],["BI","Burundi","Burundi","ብሩንዲ","ብሩንዲ"],["BE","Belgien","Belgium","ቤልጅዩም","ቤልጄም"],["BJ","Benin","Benin","ቤኒን","ቤኒን"],["BQ","Karibische Niederlande","Caribbean Netherlands","ካሪብያን ኔዘርላንድ","የካሪቢያን ኔዘርላንድስ"],["BF","Burkina Faso","Burkina Faso","ቡርኪና ፋሶ","ቡርኪና ፋሶ"],["BD","Bangladesch","Bangladesh","ባንግላደሽ","ባንግላዲሽ"],["BG","Bulgarien","Bulgaria","ቡልጋርያ","ቡልጋሪያ"],["BH","Bahrain","Bahrain","ባሕሬን","ባህሬን"],["BS","Bahamas","Bahamas","ባሃማስ","ባሃማስ"],["BA","Bosnien und Herzegowina","Bosnia & Herzegovina","ቦዝንያን ሄርዘጎቪናን","ቦስኒያ እና ሄርዞጎቪኒያ"],["BL","St. Barthélemy","St. Barthélemy","ቅዱስ ባርተለሚ","ሴንት ባርቴሌሚ"],["BY","Belarus","Belarus","ቤላሩስ","ቤላሩስ"],["BZ","Belize","Belize","በሊዝ","በሊዝ"],["BM","Bermuda","Bermuda","በርሙዳ","ቤርሙዳ"],["BO","Bolivien","Bolivia","ቦሊቭያ","ቦሊቪያ"],["BR","Brasilien","Brazil","ብራዚል","ብራዚል"],["BB","Barbados","Barbados","ባርባዶስ","ባርቤዶስ"],["BN","Brunei","Brunei","ብሩነይ","ብሩኒ"],["BT","Bhutan","Bhutan","ቡታን","ቡህታን"],["BW","Botswana","Botswana","ቦትስዋና","ቦትስዋና"],["CF","Zentralafrikanische Republik","Central African Republic","ሪፓብሊክ ማእከላይ ኣፍሪቃ","ማዕከላዊ አፍሪካ ሪፑብሊክ"],["CA","Kanada","Canada","ካናዳ","ካናዳ"],["CC","Kokosinseln","Cocos (Keeling) Islands","ደሴታት ኮኮስ","ኮኮስ(ኬሊንግ) ደሴቶች"],["CH","Schweiz","Switzerland","ስዊዘርላንድ","ስዊዘርላንድ"],["CL","Chile","Chile","ቺሌ","ቺሊ"],["CN","China","China","ቻይና","ቻይና"],["CI","Côte d’Ivoire","Côte d’Ivoire","ኮት ዲቭዋር","ኮትዲቯር"],["CM","Kamerun","Cameroon","ካሜሩን","ካሜሩን"],["CD","Kongo-Kinshasa","Congo - Kinshasa","ደሞክራስያዊት ሪፓብሊክ ኮንጎ","ኮንጎ-ኪንሻሳ"],["CG","Kongo-Brazzaville","Congo - Brazzaville","ኮንጎ","ኮንጎ ብራዛቪል"],["CK","Cookinseln","Cook Islands","ደሴታት ኩክ","ኩክ ደሴቶች"],["CO","Kolumbien","Colombia","ኮሎምብያ","ኮሎምቢያ"],["KM","Komoren","Comoros","ኮሞሮስ","ኮሞሮስ"],["CV","Kapverden","Cape Verde","ኬፕ ቨርደ","ኬፕቨርዴ"],["CR","Costa Rica","Costa Rica","ኮስታ ሪካ","ኮስታሪካ"],["CU","Kuba","Cuba","ኩባ","ኩባ"],["CW","Curaçao","Curaçao","ኩራሳው","ኩራሳዎ"],["CX","Weihnachtsinsel","Christmas Island","ደሴት ክሪስማስ","ክሪስማስ ደሴት"],["KY","Kaimaninseln","Cayman Islands","ደሴታት ካይማን","ካይማን ደሴቶች"],["CY","Zypern","Cyprus","ቆጵሮስ","ሳይፕረስ"],["CZ","Tschechien","Czechia","ቸክያ","ቼቺያ"],["DE","Deutschland","Germany","ጀርመን","ጀርመን"],["DJ","Dschibuti","Djibouti","ጅቡቲ","ጂቡቲ"],["DM","Dominica","Dominica","ዶሚኒካ","ዶሚኒካ"],["DK","Dänemark","Denmark","ደንማርክ","ዴንማርክ"],["DO","Dominikanische Republik","Dominican Republic","ዶሚኒካዊት ሪፓብሊክ","ዶመኒካን ሪፑብሊክ"],["DZ","Algerien","Algeria","ኣልጀርያ","አልጄሪያ"],["EC","Ecuador","Ecuador","ኤኳዶር","ኢኳዶር"],["EG","Ägypten","Egypt","ግብጺ","ግብጽ"],["ER","Eritrea","Eritrea","ኤርትራ","ኤርትራ"],["EH","Westsahara","Western Sahara","ምዕራባዊ ሰሃራ","ምዕራባዊ ሳህራ"],["ES","Spanien","Spain","ስጳኛ","ስፔን"],["EE","Estland","Estonia","ኤስቶንያ","ኤስቶኒያ"],["ET","Äthiopien","Ethiopia","ኢትዮጵያ","ኢትዮጵያ"],["FI","Finnland","Finland","ፊንላንድ","ፊንላንድ"],["FJ","Fidschi","Fiji","ፊጂ","ፊጂ"],["FK","Falklandinseln","Falkland Islands","ደሴታት ፎክላንድ","የፎክላንድ ደሴቶች"],["FR","Frankreich","France","ፈረንሳ","ፈረንሳይ"],["FO","Färöer","Faroe Islands","ደሴታት ፋሮ","የፋሮ ደሴቶች"],["FM","Mikronesien","Micronesia","ማይክሮነዥያ","ማይክሮኔዢያ"],["GA","Gabun","Gabon","ጋቦን","ጋቦን"],["GB","Grossbritannien (UK)","United Kingdom (UK)","ብሪጣንያ","ዩናይትድ ኪንግደም"],["GE","Georgien","Georgia","ጆርጅያ","ጆርጂያ"],["GG","Guernsey","Guernsey","ገርንዚ","ጉርነሲ"],["GH","Ghana","Ghana","ጋና","ጋና"],["GI","Gibraltar","Gibraltar","ጂብራልታር","ጂብራልተር"],["GN","Guinea","Guinea","ጊኒ","ጊኒ"],["GP","Guadeloupe","Guadeloupe","ጓደሉፕ","ጉዋደሉፕ"],["GM","Gambia","Gambia","ጋምብያ","ጋምቢያ"],["GW","Guinea-Bissau","Guinea-Bissau","ጊኒ-ቢሳው","ጊኒ-ቢሳው"],["GQ","Äquatorialguinea","Equatorial Guinea","ኢኳቶርያል ጊኒ","ኢኳቶሪያል ጊኒ"],["GR","Griechenland","Greece","ግሪኽ","ግሪክ"],["GD","Grenada","Grenada","ግረናዳ","ግሬናዳ"],["GL","Grönland","Greenland","ግሪንላንድ","ግሪንላንድ"],["GT","Guatemala","Guatemala","ጓቲማላ","ጉዋቲማላ"],["GF","Französisch-Guayana","French Guiana","ፈረንሳዊት ጊያና","የፈረንሳይ ጉዊአና"],["GU","Guam","Guam","ጓም","ጉዋም"],["GY","Guyana","Guyana","ጉያና","ጉያና"],["HK","Sonderverwaltungsregion Hongkong","Hong Kong SAR China","ፍሉይ ምምሕዳራዊ ዞባ ሆንግ ኮንግ (ቻይና)","ሆንግ ኮንግ ልዩ የአስተዳደር ክልል ቻይና"],["HN","Honduras","Honduras","ሆንዱራስ","ሆንዱራስ"],["HR","Kroatien","Croatia","ክሮኤሽያ","ክሮኤሽያ"],["HT","Haiti","Haiti","ሃይቲ","ሀይቲ"],["HU","Ungarn","Hungary","ሃንጋሪ","ሀንጋሪ"],["ID","Indonesien","Indonesia","ኢንዶነዥያ","ኢንዶኔዢያ"],["IM","Isle of Man","Isle of Man","ኣይል ኦፍ ማን","አይል ኦፍ ማን"],["IN","Indien","India","ህንዲ","ህንድ"],["IO","Britisches Territorium im Indischen Ozean","British Indian Ocean Territory","ብሪጣንያዊ ህንዳዊ ውቅያኖስ ግዝኣት","የብሪታኒያ ህንድ ውቂያኖስ ግዛት"],["IE","Irland","Ireland","ኣየርላንድ","አየርላንድ"],["IR","Iran","Iran","ኢራን","ኢራን"],["IQ","Irak","Iraq","ዒራቕ","ኢራቅ"],["IS","Island","Iceland","ኣይስላንድ","አይስላንድ"],["IL","Israel","Israel","እስራኤል","እስራኤል"],["IT","Italien","Italy","ኢጣልያ","ጣሊያን"],["JM","Jamaika","Jamaica","ጃማይካ","ጃማይካ"],["JE","Jersey","Jersey","ጀርዚ","ጀርዚ"],["JO","Jordanien","Jordan","ዮርዳኖስ","ጆርዳን"],["JP","Japan","Japan","ጃፓን","ጃፓን"],["KZ","Kasachstan","Kazakhstan","ካዛኪስታን","ካዛኪስታን"],["KE","Kenia","Kenya","ኬንያ","ኬንያ"],["KG","Kirgisistan","Kyrgyzstan","ኪርጊዝስታን","ኪርጊስታን"],["KH","Kambodscha","Cambodia","ካምቦድያ","ካምቦዲያ"],["KI","Kiribati","Kiribati","ኪሪባቲ","ኪሪባቲ"],["KN","St. Kitts und Nevis","St. Kitts & Nevis","ቅዱስ ኪትስን ኔቪስን","ቅዱስ ኪትስ እና ኔቪስ"],["KR","Südkorea","South Korea","ደቡብ ኮርያ","ደቡብ ኮሪያ"],["KW","Kuwait","Kuwait","ኩዌት","ኩዌት"],["LA","Laos","Laos","ላኦስ","ላኦስ"],["LB","Libanon","Lebanon","ሊባኖስ","ሊባኖስ"],["LR","Liberia","Liberia","ላይበርያ","ላይቤሪያ"],["LY","Libyen","Libya","ሊብያ","ሊቢያ"],["LC","St. Lucia","St. Lucia","ቅድስቲ ሉስያ","ሴንት ሉቺያ"],["LI","Liechtenstein","Liechtenstein","ሊኽተንሽታይን","ሊችተንስታይን"],["LK","Sri Lanka","Sri Lanka","ስሪ ላንካ","ሲሪላንካ"],["LS","Lesotho","Lesotho","ሌሶቶ","ሌሶቶ"],["LT","Litauen","Lithuania","ሊትዌንያ","ሊቱዌኒያ"],["LU","Luxemburg","Luxembourg","ሉክሰምበርግ","ሉክሰምበርግ"],["LV","Lettland","Latvia","ላትቭያ","ላትቪያ"],["MO","Sonderverwaltungsregion Macau","Macao SAR China","ፍሉይ ምምሕዳራዊ ዞባ ማካው (ቻይና)","ማካኦ ልዩ የአስተዳደር ክልል ቻይና"],["MF","St. Martin","St. Martin","ቅዱስ ማርቲን","ሴንት ማርቲን"],["MA","Marokko","Morocco","ሞሮኮ","ሞሮኮ"],["MC","Monaco","Monaco","ሞናኮ","ሞናኮ"],["MD","Republik Moldau","Moldova","ሞልዶቫ","ሞልዶቫ"],["MG","Madagaskar","Madagascar","ማዳጋስካር","ማዳጋስካር"],["MV","Malediven","Maldives","ማልዲቭስ","ማልዲቭስ"],["MX","Mexiko","Mexico","ሜክሲኮ","ሜክሲኮ"],["MH","Marshallinseln","Marshall Islands","ደሴታት ማርሻል","ማርሻል ደሴቶች"],["MK","Nordmazedonien","North Macedonia","ሰሜን መቄዶንያ","ሰሜን መቄዶንያ"],["ML","Mali","Mali","ማሊ","ማሊ"],["MT","Malta","Malta","ማልታ","ማልታ"],["MM","Myanmar","Myanmar (Burma)","ሚያንማር (በርማ)","ማይናማር(በርማ)"],["ME","Montenegro","Montenegro","ሞንተኔግሮ","ሞንተኔግሮ"],["MN","Mongolei","Mongolia","ሞንጎልያ","ሞንጎሊያ"],["MP","Nördliche Marianen","Northern Mariana Islands","ሰሜናዊ ደሴታት ማርያና","የሰሜናዊ ማሪያና ደሴቶች"],["MZ","Mosambik","Mozambique","ሞዛምቢክ","ሞዛምቢክ"],["MR","Mauretanien","Mauritania","ማውሪታንያ","ሞሪቴኒያ"],["MS","Montserrat","Montserrat","ሞንትሰራት","ሞንትሴራት"],["MQ","Martinique","Martinique","ማርቲኒክ","ማርቲኒክ"],["MU","Mauritius","Mauritius","ማውሪሸስ","ሞሪሸስ"],["MW","Malawi","Malawi","ማላዊ","ማላዊ"],["MY","Malaysia","Malaysia","ማለዥያ","ማሌዢያ"],["YT","Mayotte","Mayotte","ማዮት","ሜይኦቴ"],["NA","Namibia","Namibia","ናሚብያ","ናሚቢያ"],["NC","Neukaledonien","New Caledonia","ኒው ካለዶንያ","ኒው ካሌዶኒያ"],["NE","Niger","Niger","ኒጀር","ኒጀር"],["NF","Norfolkinsel","Norfolk Island","ደሴት ኖርፎልክ","ኖርፎልክ ደሴት"],["NG","Nigeria","Nigeria","ናይጀርያ","ናይጄሪያ"],["NI","Nicaragua","Nicaragua","ኒካራጓ","ኒካራጓ"],["NU","Niue","Niue","ኒዩ","ኒዌ"],["NL","Niederlande","Netherlands","ኔዘርላንድ","ኔዘርላንድ"],["NO","Norwegen","Norway","ኖርወይ","ኖርዌይ"],["NP","Nepal","Nepal","ኔፓል","ኔፓል"],["NR","Nauru","Nauru","ናውሩ","ናኡሩ"],["NZ","Neuseeland","New Zealand","ኒው ዚላንድ","ኒው ዚላንድ"],["OM","Oman","Oman","ዖማን","ኦማን"],["PK","Pakistan","Pakistan","ፓኪስታን","ፓኪስታን"],["PA","Panama","Panama","ፓናማ","ፓናማ"],["PN","Pitcairninseln","Pitcairn Islands","ደሴታት ፒትካርን","ፒትካኢርን ደሴቶች"],["PE","Peru","Peru","ፔሩ","ፔሩ"],["PH","Philippinen","Philippines","ፊሊፒንስ","ፊሊፒንስ"],["PW","Palau","Palau","ፓላው","ፓላው"],["PG","Papua-Neuguinea","Papua New Guinea","ፓፕዋ ኒው ጊኒ","ፓፑዋ ኒው ጊኒ"],["PL","Polen","Poland","ፖላንድ","ፖላንድ"],["PR","Puerto Rico","Puerto Rico","ፖርቶ ሪኮ","ፑዌርቶ ሪኮ"],["KP","Nordkorea","North Korea","ሰሜን ኮርያ","ሰሜን ኮሪያ"],["PT","Portugal","Portugal","ፖርቱጋል","ፖርቱጋል"],["PY","Paraguay","Paraguay","ፓራጓይ","ፓራጓይ"],["PS","Palästinensische Autonomiegebiete","Palestinian Territories","ግዝኣታት ፍልስጤም","የፍልስጤም ግዛት"],["PF","Französisch-Polynesien","French Polynesia","ፈረንሳዊት ፖሊነዥያ","የፈረንሳይ ፖሊኔዢያ"],["QA","Katar","Qatar","ቐጠር","ኳታር"],["RE","Réunion","Réunion","ርዩንየን","ሪዩኒየን"],["RO","Rumänien","Romania","ሩማንያ","ሮሜኒያ"],["RU","Russland","Russia","ሩስያ","ሩስያ"],["RW","Ruanda","Rwanda","ርዋንዳ","ሩዋንዳ"],["SA","Saudi-Arabien","Saudi Arabia","ስዑዲ ዓረብ","ሳውድአረቢያ"],["SD","Sudan","Sudan","ሱዳን","ሱዳን"],["SN","Senegal","Senegal","ሰነጋል","ሴኔጋል"],["SG","Singapur","Singapore","ሲንጋፖር","ሲንጋፖር"],["SH","St. Helena","St. Helena","ቅድስቲ ሄለና","ሴንት ሄለና"],["SJ","Spitzbergen und Jan Mayen","Svalbard & Jan Mayen","ስቫልባርድን ጃን ማየንን","ስቫልባርድ እና ጃን ማየን"],["SB","Salomon-Inseln","Solomon Islands","ደሴታት ሰሎሞን","ሰለሞን ደሴቶች"],["SL","Sierra Leone","Sierra Leone","ሴራ ልዮን","ሴራሊዮን"],["SV","El Salvador","El Salvador","ኤል ሳልቫዶር","ኤል ሳልቫዶር"],["SM","San Marino","San Marino","ሳን ማሪኖ","ሳን ማሪኖ"],["SO","Somalia","Somalia","ሶማልያ","ሶማሊያ"],["PM","St. Pierre und Miquelon","St. Pierre & Miquelon","ቅዱስ ፕየርን ሚከሎንን","ሴንት ፒዬር እና ሚኩኤሎን"],["RS","Serbien","Serbia","ሰርብያ","ሰርብያ"],["SS","Südsudan","South Sudan","ደቡብ ሱዳን","ደቡብ ሱዳን"],["ST","São Tomé und Príncipe","São Tomé & Príncipe","ሳኦ ቶመን ፕሪንሲፐን","ሳኦ ቶሜ እና ፕሪንሲፔ"],["SR","Suriname","Suriname","ሱሪናም","ሱሪናም"],["SK","Slowakei","Slovakia","ስሎቫክያ","ስሎቫኪያ"],["SI","Slowenien","Slovenia","ስሎቬንያ","ስሎቬኒያ"],["SE","Schweden","Sweden","ሽወደን","ስዊድን"],["SZ","Eswatini","Eswatini","ኤስዋቲኒ","ኤስዋቲኒ"],["SX","Sint Maarten","Sint Maarten","ሲንት ማርተን","ሲንት ማርተን"],["SC","Seychellen","Seychelles","ሲሸልስ","ሲሼልስ"],["SY","Syrien","Syria","ሶርያ","ሶሪያ"],["TC","Turks- und Caicosinseln","Turks & Caicos Islands","ደሴታት ቱርካትን ካይኮስን","የቱርኮችና የካኢኮስ ደሴቶች"],["TD","Tschad","Chad","ቻድ","ቻድ"],["TG","Togo","Togo","ቶጎ","ቶጐ"],["TH","Thailand","Thailand","ታይላንድ","ታይላንድ"],["TJ","Tadschikistan","Tajikistan","ታጂኪስታን","ታጃኪስታን"],["TK","Tokelau","Tokelau","ቶከላው","ቶክላው"],["TM","Turkmenistan","Turkmenistan","ቱርክመኒስታን","ቱርክሜኒስታን"],["TL","Osttimor","Timor-Leste","ቲሞር-ለስተ","ቲሞር ሌስቴ"],["TO","Tonga","Tonga","ቶንጋ","ቶንጋ"],["TT","Trinidad und Tobago","Trinidad & Tobago","ትሪኒዳድን ቶባጎን","ትሪናዳድ እና ቶቤጎ"],["TN","Tunesien","Tunisia","ቱኒዝያ","ቱኒዚያ"],["TR","Türkei","Türkiye","ቱርኪ","ቱርክ"],["TV","Tuvalu","Tuvalu","ቱቫሉ","ቱቫሉ"],["TW","Taiwan","Taiwan","ታይዋን","ታይዋን"],["TZ","Tansania","Tanzania","ታንዛንያ","ታንዛኒያ"],["UG","Uganda","Uganda","ኡጋንዳ","ዩጋንዳ"],["UA","Ukraine","Ukraine","ዩክሬን","ዩክሬን"],["UY","Uruguay","Uruguay","ኡራጓይ","ኡራጓይ"],["US","USA","USA","ኣመሪካ","ዩናይትድ ስቴትስ"],["UZ","Usbekistan","Uzbekistan","ኡዝበኪስታን","ኡዝቤኪስታን"],["VA","Vatikanstadt","Vatican City","ከተማ ቫቲካን","ቫቲካን ከተማ"],["VC","St. Vincent und die Grenadinen","St. Vincent & Grenadines","ቅዱስ ቪንሰንትን ግረነዲነዝን","ሴንት ቪንሴንት እና ግሬናዲንስ"],["VE","Venezuela","Venezuela","ቬኔዝዌላ","ቬንዙዌላ"],["VG","Britische Jungferninseln","British Virgin Islands","ደሴታት ደናግል ብሪጣንያ","የእንግሊዝ ቨርጂን ደሴቶች"],["VI","Amerikanische Jungferninseln","U.S. Virgin Islands","ደሴታት ደናግል ኣመሪካ","የአሜሪካ ቨርጂን ደሴቶች"],["VN","Vietnam","Vietnam","ቬትናም","ቬትናም"],["VU","Vanuatu","Vanuatu","ቫንዋቱ","ቫኑአቱ"],["WF","Wallis und Futuna","Wallis & Futuna","ዋሊስን ፉቱናን","ዋሊስ እና ፉቱና ደሴቶች"],["WS","Samoa","Samoa","ሳሞኣ","ሳሞአ"],["YE","Jemen","Yemen","የመን","የመን"],["ZA","Südafrika","South Africa","ደቡብ ኣፍሪቃ","ደቡብ አፍሪካ"],["ZM","Sambia","Zambia","ዛምብያ","ዛምቢያ"],["ZW","Zimbabwe","Zimbabwe","ዚምባብዌ","ዚምቧቤ"],["XK","Kosovo","Kosovo","ኮሶቮ","ኮሶቮ"]];
+    var TOP=['GB','CA','US','TH','AE','JP','ID','KE','EG','VN','DO','MV','SG','ET'];
+    var IX={de:1,en:2,ti:3,am:4};
+    var TX={
+      de:{ph:'Bitte wählen',pop:'Beliebt',all:'Alle Länder',none:'Staatenlos',hi:'Hallo KOKOB, ich möchte ein Visum beantragen.',n:'Name',d:'Reiseziel',p:'Nationalität',h:'Wohnland',t:'Reisedatum',open:'noch offen'},
+      en:{ph:'Please choose',pop:'Popular',all:'All countries',none:'Stateless',hi:'Hello KOKOB, I would like to apply for a visa.',n:'Name',d:'Destination',p:'Nationality',h:'Country of residence',t:'Travel date',open:'not sure yet'},
+      ti:{ph:'ምረጹ',pop:'ዝፍተዉ',all:'ኩሉ ሃገራት',none:'ዜግነት ዘይብሉ',hi:'ሰላም KOKOB፣ ቪዛ ክሓትት ደልየ ኣለኹ።',n:'ስም',d:'መዕለቢ ሃገር',p:'ዜግነት',h:'ዝነብረሉ ሃገር',t:'ዕለት መገሻ',open:'ገና ኣይተወሰነን'},
+      am:{ph:'ይምረጡ',pop:'ተወዳጅ',all:'ሁሉም ሀገሮች',none:'ሀገር አልባ',hi:'ሰላም KOKOB፣ ቪዛ ማመልከት እፈልጋለሁ።',n:'ስም',d:'መድረሻ ሀገር',p:'ዜግነት',h:'የምኖርበት ሀገር',t:'የጉዞ ቀን',open:'ገና አልተወሰነም'}
+    };
+    function X(l){return TX[l]||TX.en}
+    function nm(c,l){if(c==='NONE')return X(l).none;for(var i=0;i<C.length;i++)if(C[i][0]===c)return C[i][IX[l]||2]}
+    function norm(t){return t.normalize('NFD').replace(/[\u0300-\u036f]/g,'')}
+    function fill(l){
+      var ci=IX[l]||2;var sorted=C.slice().sort(function(a,b){return norm(a[ci]).localeCompare(norm(b[ci]),l)});
+      var ph=X(l).ph;
+      function opt(c,t){return '<option value="'+c+'">'+t+'</option>'}
+      var all=sorted.map(function(x){return opt(x[0],x[ci])}).join('');
+      ['dest','pass','home'].forEach(function(n){
+        var el=f.elements[n], cur=el.value, h=opt('',ph);
+        if(n==='dest'){h+='<optgroup label="'+X(l).pop+'">'+TOP.map(function(c){return opt(c,nm(c,l))}).join('')+'</optgroup><optgroup label="'+X(l).all+'">'+all+'</optgroup>'}
+        else if(n==='pass'){h+=all+opt('NONE',nm('NONE',l))}
+        else h+=all;
+        el.innerHTML=h; el.value=cur;
+      });
+    }
+    function lang(){return document.body.getAttribute('data-lang')}
+    function tpl(){var x=X(lang());return x.hi+'\n'+x.d+': \n'+x.p+': \n'+x.h+': \n'+x.t+': '}
+
+    var VT={
+      need:{de:'Was wir brauchen',en:'What we need',ti:'እንታይ የድልየና',am:'የሚያስፈልገን'},
+      req:{de:'Jetzt anfragen',en:'Request now',ti:'ሕጂ ሕተቱ',am:'አሁን ይጠይቁ'},
+      days:{de:' Tage',en:' days',ti:' መዓልቲ',am:' ቀናት'},
+      same:{de:'am selben Tag',en:'same day',ti:'ኣብ ሓደ መዓልቲ',am:'በዚያው ቀን'},
+      std:{de:'Standard',en:'Standard',ti:'ስታንዳርድ',am:'መደበኛ'},
+      exp:{de:'Express',en:'Express',ti:'ኤክስፕረስ',am:'ኤክስፕረስ'},
+      proc:{de:'Bearbeitungszeit',en:'Processing time',ti:'Processing time',am:'Processing time'},
+      months:{de:' Monate',en:' months',ti:' months',am:' months'},
+      weeks:{de:' Wochen',en:' weeks',ti:' ሰሙን',am:' ሳምንታት'},
+      price:{de:'Preis',en:'Price',ti:'ዋጋ',am:'ዋጋ'},
+      from:{de:'ab',en:'from',ti:'ካብ',am:'ከ'},
+      valid:{de:'Gültigkeit',en:'Validity',ti:'Validity',am:'Validity'},
+      ask:{de:'Preis auf Anfrage',en:'Price on request',ti:'ዋጋ ብሕቶ',am:'ዋጋ በጥያቄ'}
+    };
+    var RQ={
+      jobinv:['Arbeitsvertrag / Arbeitsbestätigung oder Einladungsbrief','Work contract / proof of employment or invitation letter','Work contract / proof of employment or invitation letter','Work contract / proof of employment or invitation letter'],
+      job:['Beruf','Occupation','ሞያ','ሙያ'],
+      ethaddr:['Hotel oder Familie in Äthiopien (Adresse, Telefon)','Hotel or family in Ethiopia (address, phone)','ሆቴል ወይ ስድራ ኣብ ኢትዮጵያ (ኣድራሻ፣ ተሌፎን)','በኢትዮጵያ ሆቴል ወይም ቤተሰብ (አድራሻ፣ ስልክ)'],
+      permit:['Aufenthaltstitel oder ID','Residence permit or ID','ፍቓድ መንበሪ ወይ መንነት ወረቐት','የመኖሪያ ፈቃድ ወይም መታወቂያ'],
+      contract:['Arbeitsvertrag','Employment contract','ውዕል ስራሕ','የሥራ ውል'],
+      lease:['Mietvertrag','Rental contract','ውዕል ክራይ ገዛ','የኪራይ ውል'],
+      pay3:['Lohnabrechnungen der letzten 3 Monate','Payslips, last 3 months','ናይ ዝሓለፉ 3 ኣዋርሕ መግለጺ ደሞዝ','ያለፉት 3 ወራት የደመወዝ መግለጫ'],
+      bank3:['Kontoauszüge der letzten 3 Monate','Bank statements, last 3 months','ናይ ዝሓለፉ 3 ኣዋርሕ ናይ ባንክ መግለጺ','ያለፉት 3 ወራት የባንክ መግለጫ'],
+      father:['Vorname und Geburtsdatum des Vaters',"Father's first name and date of birth",'ስም ኣቦን ዕለት ልደቱን','የአባት ስምና የትውልድ ቀን'],
+      mother:['Vorname und Geburtsdatum der Mutter',"Mother's first name and date of birth",'ስም ኣደን ዕለት ልደታን','የእናት ስምና የትውልድ ቀን'],
+      lasteu:['Letzte Reise in die EU (wann und wohin)','Last trip to the EU (when and where)','ናይ መወዳእታ መገሻ ናብ EU (መዓስን ናበይን)','የመጨረሻ ጉዞ ወደ EU (መቼና የት)'],
+      lastnoneu:['Letzte Reise ausserhalb der EU (wann und wohin)','Last trip outside the EU (when and where)','ናይ መወዳእታ መገሻ ካብ EU ወጻኢ (መዓስን ናበይን)','የመጨረሻ ጉዞ ከEU ውጭ (መቼና የት)'],
+      tdate:['Geplantes Reisedatum','Planned travel date','ዝተሓሰበ ዕለት መገሻ','የታቀደ የጉዞ ቀን'],
+      idphoto:['Foto vom Ausweis','Photo of your ID','ስእሊ መንነት ወረቐት','የመታወቂያ ፎቶ'],
+      hotel:['Hotelbuchung','Hotel booking','ምሕዛእ ሆቴል','የሆቴል ቦታ ማስያዣ'],
+      employer2:['Arbeitgeber (Name und Adresse)','Employer (name and address)','ኣስራሒ (ስምን ኣድራሻን)','አሰሪ (ስምና አድራሻ)'],
+      bank1:['Kontoauszug oder Lohnabrechnung (1 Monat)','Bank statement or payslip (1 month)','ናይ ባንክ መግለጺ ወይ መግለጺ ደሞዝ (1 ወርሒ)','የባንክ መግለጫ ወይም የደመወዝ መግለጫ (1 ወር)'],
+      pass:['Foto der Passseite mit Ihren Daten','Passport photo (data page)','ስእሊ ገጽ ፓስፖርት ምስ ሓበሬታኹም','የፓስፖርት መረጃ ገጽ ፎቶ'],
+      pass61:['Passseite (mind. 6 Monate gültig, 1 freie Seite)','Passport data page (valid 6+ months, 1 blank page)','ገጽ ፓስፖርት (ብውሑዱ 6 ኣዋርሕ ዝጸንሕ፣ 1 ባዶ ገጽ)','የፓስፖርት መረጃ ገጽ (ቢያንስ 6 ወር የሚቆይ፣ 1 ባዶ ገጽ)'],
+      pass6:['Passseite (mind. 6 Monate gültig)','Passport data page (valid 6+ months)','ገጽ ፓስፖርት (ብውሑዱ 6 ኣዋርሕ ዝጸንሕ)','የፓስፖርት መረጃ ገጽ (ቢያንስ 6 ወር የሚቆይ)'],
+      portrait:['Porträtfoto (Gesicht gut sichtbar, heller Hintergrund)','Portrait photo (face clearly visible, plain background)','ስእሊ ገጽ (ገጽ ብንጹር ዝረአ፣ ጻዕዳ ድሕሪት)','የፊት ፎቶ (ፊት በግልጽ የሚታይ፣ ነጭ ዳራ)'],
+      bphoto:['Farbfoto, Oberkörper, neutraler Hintergrund','Colour photo, half body, neutral background','ሕብራዊ ስእሊ፣ ፍርቂ ኣካል፣ ገለልተኛ ድሕሪት','ባለቀለም ፎቶ፣ ግማሽ አካል፣ ገለልተኛ ዳራ'],
+      email:['E-Mail und Telefonnummer','Email and phone number','ኢመይልን ቁጽሪ ተሌፎንን','ኢሜይልና ስልክ ቁጥር'],
+      home:['Wohnadresse','Home address','ኣድራሻ መንበሪ','የመኖሪያ አድራሻ'],
+      emerg:['Notfallkontakt (Name, Telefon, E-Mail)','Emergency contact (name, phone, email)','ኣብ ህጹጽ ግዜ ዝርከብ ሰብ (ስም፣ ተሌፎን፣ ኢመይል)','የአደጋ ጊዜ ተጠሪ (ስም፣ ስልክ፣ ኢሜይል)'],
+      usaddr:['Adresse in den USA (Hotel oder Kontaktperson)','Address in the USA (hotel or contact person)','ኣድራሻ ኣብ ኣመሪካ (ሆቴል ወይ ሰብ)','በአሜሪካ ያለ አድራሻ (ሆቴል ወይም ግለሰብ)'],
+      employer:['Arbeitgeber (Name, Adresse, Telefon), falls angestellt','Employer (name, address, phone), if employed','ኣስራሒ (ስም፣ ኣድራሻ፣ ተሌፎን)፣ እንተ ሰሪሕኩም','አሰሪ (ስም፣ አድራሻ፣ ስልክ)፣ ተቀጣሪ ከሆኑ'],
+      social:['Social-Media-Namen der letzten 5 Jahre (falls vorhanden)','Social media handles of the last 5 years (if any)','ኣስማት ማሕበራዊ ሚድያ ናይ ዝሓለፉ 5 ዓመታት (እንተሎ)','ያለፉት 5 ዓመታት የማኅበራዊ ሚዲያ ስሞች (ካለ)'],
+      flight:['Flugbuchung (Hin- und Rückflug)','Flight booking (arrival and return)','ቲኬት ነፋሪት (ምኻድን ምምላስን)','የበረራ ትኬት (መሄጃና መመለሻ)'],
+      kehotel:['Hotelbuchung oder Adresse und Telefon von Familie/Freunden in Kenia','Hotel booking or address and phone of family/friends in Kenya','ምሕዛእ ሆቴል ወይ ኣድራሻን ተሌፎንን ስድራ/ፈተውቲ ኣብ ኬንያ','የሆቴል ቦታ ማስያዣ ወይም በኬንያ ያሉ ቤተሰብ/ጓደኞች አድራሻና ስልክ'],
+      yellow:['Gelbfieber-Impfzertifikat (falls verlangt)','Yellow fever certificate (if required)','ምስክር ወረቐት ክታበት ቢጫ ረስኒ (እንተተደልዩ)','የቢጫ ወባ ክትባት ሰርተፍኬት (ከተጠየቀ)'],
+      bank:["Kontoauszüge der letzten 3 Monate, mind. USD 2'000 Guthaben",'Bank statements, last 3 months, min. balance USD 2,000','ናይ ዝሓለፉ 3 ኣዋርሕ ናይ ባንክ መግለጺ፣ ብውሑዱ USD 2,000','ያለፉት 3 ወራት የባንክ መግለጫ፣ ቢያንስ USD 2,000'],
+      idaddr:['Adresse in Indonesien (Hotel oder Wohnadresse)','Address in Indonesia (hotel or residence)','ኣድራሻ ኣብ ኢንዶነዥያ (ሆቴል ወይ መንበሪ)','በኢንዶኔዥያ ያለ አድራሻ (ሆቴል ወይም መኖሪያ)'],
+      hotelpaid:['Hotelbuchung (bestätigt und bezahlt)','Hotel booking (confirmed and paid)','ምሕዛእ ሆቴል (ዝተረጋገጸን ዝተኸፍለን)','የሆቴል ቦታ ማስያዣ (የተረጋገጠና የተከፈለ)'],
+      accom:['Unterkunft (Hotel oder volle Adresse bei Familie/Freunden)','Accommodation (hotel, or full address if staying with family/friends)','መንበሪ (ሆቴል ወይ ምሉእ ኣድራሻ ስድራ/ፈተውቲ)','ማረፊያ (ሆቴል ወይም የቤተሰብ/ጓደኞች ሙሉ አድራሻ)']
+    };
+    var VISAS=[
+      {c:'GB',g:['6 Monate','6 months','6 months','6 months'],f:'🇬🇧',n:['Grossbritannien (UK)','United Kingdom (UK)','ብሪጣንያ (UK)','ዩናይትድ ኪንግደም (UK)'],s:['Besuchervisum','Visitor visa','ቪዛ በጻሒ','የጎብኚ ቪዛ'],p:[[null,450,'2–3w']],r:['pass','permit','contract','lease','pay3','bank3','father','mother','lasteu','lastnoneu','tdate'],
+       x:['Bearbeitung ab Zahlungseingang.','Processing time counts from payment.','ግዜ መስርሕ ካብ ክፍሊት ይጅምር። ቪዛ ን6 ኣዋርሕ ይጸንሕ።','የሂደቱ ጊዜ ከክፍያ ጀምሮ ይቆጠራል። ቪዛው ለ6 ወር ያገለግላል።']},
+      {c:'ET',g:['1 Monat','1 month','1 month','1 month'],f:'🇪🇹',n:['Äthiopien','Ethiopia','ኢትዮጵያ','ኢትዮጵያ'],s:['Touristenvisum','Tourist visa','ቪዛ ቱሪስት','የቱሪስት ቪዛ'],p:[[null,100,'2–5']],r:['pass','portrait','flight','job','home','ethaddr']},
+      {c:'CA',f:'🇨🇦',g:['Bis zu 10 Jahre','Up to 10 years','Up to 10 years','Up to 10 years'],n:['Kanada','Canada','Canada','Canada'],s:['Besuchervisum','Visitor visa','Visitor visa','Visitor visa'],p:[[null,500,'2–3m']],r:['pass','permit','jobinv','lease','pay3','bank3','father','mother','lasteu','lastnoneu','tdate'],
+       x:['Biometrie nötig (Fingerabdrücke und Foto). In der Schweiz gibt es kein Visa-Center dafür. Bearbeitung ab vollständigen Unterlagen.','Biometrics required (fingerprints and photo). There is no visa application centre in Switzerland. Processing starts once documents are complete.','Biometrics required (fingerprints and photo). There is no visa application centre in Switzerland. Processing starts once documents are complete.','Biometrics required (fingerprints and photo). There is no visa application centre in Switzerland. Processing starts once documents are complete.']},
+      {c:'TH',g:['Bis zu 2 Monate','Up to 2 months','Up to 2 months','Up to 2 months'],f:'🇹🇭',n:['Thailand','Thailand','ታይላንድ','ታይላንድ'],s:['Touristenvisum','Tourist visa','ቪዛ ቱሪስት','የቱሪስት ቪዛ'],p:[[null,150,'7']],r:['portrait','pass','idphoto','hotel','flight','home','employer2','bank1']},
+      {c:'ID',g:['Einreise innert 90 Tagen, Aufenthalt 60 Tage (verlängerbar bis 180 Tage)','Enter within 90 days, stay 60 days (extendable up to 180 days)','Enter within 90 days, stay 60 days (extendable up to 180 days)','Enter within 90 days, stay 60 days (extendable up to 180 days)'],f:'🇮🇩',n:['Bali / Indonesien','Bali / Indonesia','ባሊ / ኢንዶነዥያ','ባሊ / ኢንዶኔዥያ'],s:['Touristenvisum (C1 / 211A)','Tourist visa (C1 / 211A)','ቪዛ ቱሪስት (C1 / 211A)','የቱሪስት ቪዛ (C1 / 211A)'],p:[['exp',320,'7'],['std',260,'10–15']],r:['bphoto','pass6','bank','flight','idaddr']},
+      {c:'EG',g:['1 Monat','1 month','1 month','1 month'],f:'🇪🇬',n:['Ägypten','Egypt','ግብጺ','ግብፅ'],s:['Touristenvisum','Tourist visa','ቪዛ ቱሪስት','የቱሪስት ቪዛ'],p:[[null,200,'5',1]],r:['pass','flight'],
+       x:['Der Preis hängt von Nationalität und Visumart ab.','Price depends on nationality and visa type.','ዋጋ ኣብ ዜግነትን ዓይነት ቪዛን ይምርኮስ።','ዋጋው በዜግነትና በቪዛ ዓይነት ይወሰናል።']},
+      {c:'KE',g:['Bis zu 3 Monate','Up to 3 months','Up to 3 months','Up to 3 months'],f:'🇰🇪',n:['Kenia','Kenya','ኬንያ','ኬንያ'],s:['Visum &amp; Krankenversicherung','Visa &amp; health insurance','ቪዛን መድሕን ጥዕናን','ቪዛና የጤና መድን'],p:[[null,450,'5']],r:['pass61','portrait','flight','kehotel','email','yellow']},
+      {c:'MV',g:['1 Monat','1 month','1 month','1 month'],f:'🇲🇻',n:['Malediven','Maldives','ማልዲቭስ','ማልዲቭስ'],s:['Traveller Declaration (IMUGA)','Traveller Declaration (IMUGA)','Traveller Declaration (IMUGA)','Traveller Declaration (IMUGA)'],p:[[null,50,'2']],r:['pass','flight','hotelpaid','email'],
+       x:['Wird innerhalb von 96 Std. vor dem Flug eingereicht. Sie erhalten einen QR-Code.','Submitted within 96 hours before your flight. You receive a QR code.','ቅድሚ በረራ ኣብ ውሽጢ 96 ሰዓት ይቐርብ። QR ኮድ ትረኽቡ።','ከበረራ በፊት በ96 ሰዓት ውስጥ ይቀርባል። QR ኮድ ያገኛሉ።']},
+      {c:'DO',g:['1 Monat','1 month','1 month','1 month'],f:'🇩🇴',n:['Dominikanische Republik','Dominican Republic','ዶሚኒካን ሪፓብሊክ','ዶሚኒካን ሪፐብሊክ'],s:['e-Ticket','e-Ticket','e-Ticket','e-Ticket'],p:[[null,50,'2']],r:['pass','flight','accom','home'],
+       x:['Kann ca. 1 Woche vor Ankunft gemacht werden. Sie erhalten einen QR-Code.','Can be done about 1 week before arrival. You receive a QR code.','ቅድሚ ምብጻሕ ኣስታት 1 ሰሙን ክግበር ይኽእል። QR ኮድ ትረኽቡ።','ከመድረስዎ 1 ሳምንት ገደማ በፊት ሊሰራ ይችላል። QR ኮድ ያገኛሉ።']}
+    ];
+    function renderVisas(l){
+      var i=(IX[l]||2)-1, g=document.getElementById('vgrid'); if(!g)return;
+      g.innerHTML=VISAS.map(function(v){
+        var rows=v.p.map(function(r){
+          var t=!r[2]?'':r[2]==='same'?VT.same[l]:/w$/.test(r[2])?(r[2].slice(0,-1)+VT.weeks[l]):/m$/.test(r[2])?(r[2].slice(0,-1)+VT.months[l]):(r[2]+VT.days[l]);
+          var lab=r[0]?VT[r[0]][l]:VT.price[l];
+          var pr=r[1]==null?'<span class="pr ask">'+VT.ask[l]+'</span>':'<span class="pr">'+(r[3]?'<small>'+VT.from[l]+'</small> ':'')+'CHF '+r[1]+'</span>';
+          return '<div class="row"><div class="rt"><span class="lab">'+lab+'</span>'+pr+'</div>'+(t?'<div class="t">⏱ '+VT.proc[l]+': <b>'+t+'</b></div>':'')+'</div>'}).join('');
+        var li=v.r.map(function(k){return '<li>'+RQ[k][i]+'</li>'}).join('');
+        return '<div class="vc"><div class="top"><span class="flag">'+v.f+'</span><div><h3>'+v.n[i]+'</h3><div class="subt">'+v.s[i]+'</div></div></div>'+
+          '<div class="rows">'+rows+'</div>'+(v.g?'<div class="valid">📅 '+VT.valid[l]+': <b>'+v.g[i]+'</b></div>':'')+'<details><summary>'+VT.need[l]+'</summary><ul>'+li+'</ul>'+(v.x?'<p class="vn">'+v.x[i]+'</p>':'')+'</details>'+
+          '<button class="btn" type="button" data-pick="'+v.c+'">'+VT.req[l]+'</button></div>'}).join('');
+    }
+    document.addEventListener('click',function(e){
+      var b=e.target.closest&&e.target.closest('[data-pick]'); if(!b)return;
+      f.elements.dest.value=b.getAttribute('data-pick');
+      document.getElementById('anfrage').scrollIntoView({behavior:'smooth',block:'start'});
+      setTimeout(function(){try{f.elements.pass.focus({preventScroll:true})}catch(x){}},500);
+    });
+    function upd(){
+      var l=lang();
+      document.querySelectorAll('[data-wa]').forEach(function(a){a.href='https://wa.me/'+NUM+'?text='+encodeURIComponent(tpl())});
+      fill(l);
+      renderVisas(l);
+      document.querySelectorAll('#rq [data-ph-de]').forEach(function(i){i.placeholder=i.dataset['ph'+l.charAt(0).toUpperCase()+l.slice(1)]||i.dataset.phEn});
+    }
+    upd(); new MutationObserver(upd).observe(document.body,{attributes:true,attributeFilter:['data-lang']});
+    f.addEventListener('submit',function(e){
+      e.preventDefault();
+      var v=function(n){return f.elements[n].value.trim()}, sel=f.elements.dest;
+      if(!v('dest')||!v('pass')||!v('home')||!v('name')){document.getElementById('rq-err').classList.add('show');return}
+      document.getElementById('rq-err').classList.remove('show');
+      var x=X(lang()), t=function(n){var e=f.elements[n];return e.options[e.selectedIndex].textContent}, d=t('dest');
+      var msg=x.hi+'\n'+x.n+': '+v('name')+'\n'+x.d+': '+d+'\n'+x.p+': '+t('pass')+'\n'+x.h+': '+t('home')+'\n'+x.t+': '+(v('date')||x.open);
+      var url='https://wa.me/'+NUM+'?text='+encodeURIComponent(msg);
+      var link=document.getElementById('rq-link'); link.href=url; document.getElementById('rq-fb').classList.add('show');
+      var w=null; try{w=window.open(url,'_blank')}catch(x){}
+    });
+  })();
+</script>
+</body>
+</html>
